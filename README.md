@@ -1,6 +1,6 @@
 # GTA VI: Eşref Tek Edition 🚧
 
-> **⚠️ Durum:** Bu proje şu anda **geliştirme aşamasındadır (Work in Progress)**. Dosyalar tamamlandığında Google Drive bağlantısı üzerinden paylaşılacaktır.
+> **✅ Durum:** İlk sürüm (**v1.0.0**) yayınlandı! Proje geliştirilmeye devam etmektedir.
 
 Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı mod projesine aittir. Proje; *Eşref Rüya* dizisindeki karakterleri, hikâyeyi, görevleri ve Türkçe diyalog altyazılarını GTA 6 evrenine uyarlamayı amaçlamaktadır. 
 
@@ -17,12 +17,16 @@ Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı 
 - [ ] **Chapter 3** (Görevler ve diyaloglar)
 - [ ] **Chapter 4** (Görevler ve diyaloglar)
 - [ ] **Chapter 5** (Final - Görevler ve diyaloglar)
-- [ ] Paketleme ve Google Drive indirme bağlantısı
+- [x] Paketleme ve Google Drive indirme bağlantısı
 
 ---
 
 ## 📥 İndirme ve Kurulum
-*Mod dosyaları henüz yüklenmedi. İlk oynanabilir sürüm (v0.1) tamamlandığında indirme bağlantısı buraya eklenecektir.*
+
+Modun ilk sürümü (**v1.0.0**) indirmeye açıktır:
+
+* **Doğrudan İndir:** [GTA VI - Eşref Tek Edition v1.0.0 (Google Drive)](https://google.com)
+* **Sürüm Notları & Kurulum Rehberi:** [GitHub Releases Sayfası](https://github.com)
 
 ---
 
