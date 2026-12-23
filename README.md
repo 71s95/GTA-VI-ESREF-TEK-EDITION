@@ -13,7 +13,7 @@ Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı 
 - [x] Karakter isimleri uyarlaması
 - [x] Hikâye kurgusu tasarımı
 - [x] **Chapter 1** (Görevler ve senaryo tamamlandı, diyaloglar yapım aşamasında)
-- [ ] **Chapter 2** (Görevler ve diyaloglar)
+- [x] **Chapter 2** (Görevler ve diyaloglar)
 - [ ] **Chapter 3** (Görevler ve diyaloglar)
 - [ ] **Chapter 4** (Görevler ve diyaloglar)
 - [ ] **Chapter 5** (Final - Görevler ve diyaloglar)
