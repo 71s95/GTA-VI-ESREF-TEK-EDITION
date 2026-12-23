@@ -2,7 +2,7 @@
 
 > **⚠️ Durum:** Bu proje şu anda **geliştirme aşamasındadır (Work in Progress)**. Dosyalar tamamlandığında Google Drive bağlantısı üzerinden paylaşılacaktır.
 
-Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı mod projesine aittir. Proje; *Eşref Rüya* dizisindeki karakterleri, araçları, hikâyeyi, görevleri ve Türkçe konuşma altyazılarını GTA 6 evrenine uyarlamayı amaçlamaktadır. 
+Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı mod projesine aittir. Proje; *Eşref Rüya* dizisindeki karakterleri, hikâyeyi, görevleri ve Türkçe diyalog altyazılarını GTA 6 evrenine uyarlamayı amaçlamaktadır. 
 
 *Not: Resmî bir Rockstar Games ürünü değildir.*
 
@@ -12,10 +12,11 @@ Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı 
 
 - [x] Karakter isimleri uyarlaması
 - [x] Hikâye kurgusu tasarımı
-- [x] **Chapter 1** görevleri ve senaryosu
-- [ ] **Chapter 2** ve devam bölümleri
-- [ ] Özel araç kaplamaları ve modelleri
-- [ ] Türkçe konuşma altyazıları ve ses uyarlamaları
+- [x] **Chapter 1** (Görevler ve senaryo tamamlandı, diyaloglar yapım aşamasında)
+- [ ] **Chapter 2** (Görevler ve diyaloglar)
+- [ ] **Chapter 3** (Görevler ve diyaloglar)
+- [ ] **Chapter 4** (Görevler ve diyaloglar)
+- [ ] **Chapter 5** (Final - Görevler ve diyaloglar)
 - [ ] Paketleme ve Google Drive indirme bağlantısı
 
 ---
