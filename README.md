@@ -25,7 +25,7 @@ Bu depo, GTA 6 için geliştirilen **Eşref Tek Edition** adlı hayran yapımı 
 
 Modun ilk sürümü (**v1.0.0**) indirmeye açıktır:
 
-* **Doğrudan İndir:** [GTA VI - Eşref Tek Edition v1.0.0 (Google Drive)](https://google.com)
+* **Doğrudan İndir:** [GTA VI - Eşref Tek Edition v1.0.0 (Google Drive)](https://drive.google.com/file/d/11exZuMQOvx-ZA2F0-hsUerNeuhkwlzyK/view)
 * **Sürüm Notları & Kurulum Rehberi:** [GitHub Releases Sayfası](https://github.com)
 
 ---
