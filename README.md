@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="Neon Vice City Drama Poster" src="https://github.com/user-attachments/assets/3421de06-d3bb-46ee-ac8b-88a93fe96128" />
+<img width="1672" height="941" alt="Vice City_ Eşref Tek" src="https://github.com/user-attachments/assets/c5d969c8-d3d3-40e6-b52b-80b712abbe2e" />
 # GTA VI: Eşref Tek Edition 🚧
 
 > **✅ Durum:** İlk sürüm (**v1.0.0**) yayınlandı! Proje geliştirilmeye devam etmektedir.
